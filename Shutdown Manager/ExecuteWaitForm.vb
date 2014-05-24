@@ -11,24 +11,24 @@ Public Class ExecuteWaitForm
 
     Private Sub Form2_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
         NotifyIcon1.Visible = False
-        ToolTip1.SetToolTip(Button1, "Perform The Operation Now!")
-        ToolTip1.SetToolTip(exitPictureBox, "Cancel the Countdown")
-        ToolTip1.SetToolTip(Button2, "Go to the Main window")
+        ToolTip1.SetToolTip(Button1, "Perform the operation now!")
+        ToolTip1.SetToolTip(exitPictureBox, "Cancel timer and Exit")
+        ToolTip1.SetToolTip(Button2, "Go to main window")
         ToolTip1.SetToolTip(ProgressBar1, "Progress")
-        ToolTip1.SetToolTip(Button3, "Minimize to System Tray")
+        ToolTip1.SetToolTip(Button3, "Minimize to system tray")
 
 
         If SelectionForm.rbhibernate.Checked Then
             Label1.Text = "Hibernating in"
 
         ElseIf SelectionForm.rbshutdown.Checked Then
-            Label1.Text = "Shutting Down in"
+            Label1.Text = "Shutting down in"
 
         ElseIf SelectionForm.rblock.Checked Then
             Label1.Text = "Locking in"
 
         ElseIf SelectionForm.rblogoff.Checked Then
-            Label1.Text = "Logging Off in"
+            Label1.Text = "Logging off in"
 
         ElseIf SelectionForm.rbrestart.Checked Then
             Label1.Text = "Restarting in"
@@ -86,21 +86,12 @@ Public Class ExecuteWaitForm
 
         End If
 
-
-
-
-
-
-
-
     End Sub
 
 
     Private Sub Form_FormClosing(ByVal sender As Object, ByVal e As System.Windows.Forms.FormClosingEventArgs) Handles Me.FormClosing
         Application.Exit()
     End Sub
-
-
 
 
     Private Sub Button1_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Button1.Click
