@@ -1,4 +1,4 @@
-﻿Public Class Form1
+﻿Public Class SelectionForm
 
     Private Sub PictureBox2_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles PictureBox2.Click
         Application.Exit()
@@ -11,7 +11,7 @@
 
         Else
 
-            Form2.Show()
+            ExecuteWaitForm.Show()
             Me.Hide()
 
         End If
@@ -28,5 +28,5 @@
         ToolTip1.SetToolTip(PictureBox2, "Exit")
     End Sub
 
-    
+
 End Class

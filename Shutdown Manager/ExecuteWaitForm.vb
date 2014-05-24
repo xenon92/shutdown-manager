@@ -1,6 +1,6 @@
 ﻿
 
-Public Class Form2
+Public Class ExecuteWaitForm
 
     Declare Function LockWorkStation Lib "user32.dll" () As Long
 
@@ -18,34 +18,34 @@ Public Class Form2
         ToolTip1.SetToolTip(Button3, "Minimize to System Tray")
 
 
-        If Form1.rbhibernate.Checked Then
+        If SelectionForm.rbhibernate.Checked Then
             Label1.Text = "Hibernating in"
 
-        ElseIf Form1.rbshutdown.Checked Then
+        ElseIf SelectionForm.rbshutdown.Checked Then
             Label1.Text = "Shutting Down in"
 
-        ElseIf Form1.rblock.Checked Then
+        ElseIf SelectionForm.rblock.Checked Then
             Label1.Text = "Locking in"
 
-        ElseIf Form1.rblogoff.Checked Then
+        ElseIf SelectionForm.rblogoff.Checked Then
             Label1.Text = "Logging Off in"
 
-        ElseIf Form1.rbrestart.Checked Then
+        ElseIf SelectionForm.rbrestart.Checked Then
             Label1.Text = "Restarting in"
-        ElseIf Form1.rbsleep.Checked Then
+        ElseIf SelectionForm.rbsleep.Checked Then
             Label1.Text = "Sleeping in"
 
         End If
 
 
 
-        ProgressBar1.Maximum = (Form1.NumericUpDown1.Value * 60 * 60) + (Form1.NumericUpDown2.Value * 60)
+        ProgressBar1.Maximum = (SelectionForm.NumericUpDown1.Value * 60 * 60) + (SelectionForm.NumericUpDown2.Value * 60)
 
 
 
         Timer1.Start()
 
-        Label2.Text = (Form1.NumericUpDown1.Value * 60) + (Form1.NumericUpDown2.Value) + 1
+        Label2.Text = (SelectionForm.NumericUpDown1.Value * 60) + (SelectionForm.NumericUpDown2.Value) + 1
 
 
     End Sub
@@ -66,17 +66,17 @@ Public Class Form2
         If ProgressBar1.Value = ProgressBar1.Maximum Then
             Timer1.Stop()
 
-            If Form1.rblogoff.Checked Then
+            If SelectionForm.rblogoff.Checked Then
                 Shell("shutdown -l")
-            ElseIf Form1.rbhibernate.Checked Then
+            ElseIf SelectionForm.rbhibernate.Checked Then
                 Shell("shutdown -h")
-            ElseIf Form1.rbshutdown.Checked Then
+            ElseIf SelectionForm.rbshutdown.Checked Then
                 Shell("shutdown -s")
-            ElseIf Form1.rblock.Checked Then
+            ElseIf SelectionForm.rblock.Checked Then
                 LockWorkStation()
-            ElseIf Form1.rbrestart.Checked Then
+            ElseIf SelectionForm.rbrestart.Checked Then
                 Shell("shutdown -r")
-            ElseIf Form1.rbsleep.Checked Then
+            ElseIf SelectionForm.rbsleep.Checked Then
                 Application.SetSuspendState(PowerState.Suspend, True, True)
 
             End If
@@ -99,22 +99,22 @@ Public Class Form2
     Private Sub Form_FormClosing(ByVal sender As Object, ByVal e As System.Windows.Forms.FormClosingEventArgs) Handles Me.FormClosing
         Application.Exit()
     End Sub
-      
+
 
 
 
     Private Sub Button1_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Button1.Click
-        If Form1.rblogoff.Checked Then
+        If SelectionForm.rblogoff.Checked Then
             Shell("shutdown -l")
-        ElseIf Form1.rbhibernate.Checked Then
+        ElseIf SelectionForm.rbhibernate.Checked Then
             Shell("shutdown -h")
-        ElseIf Form1.rbshutdown.Checked Then
+        ElseIf SelectionForm.rbshutdown.Checked Then
             Shell("shutdown -s")
-        ElseIf Form1.rblock.Checked Then
+        ElseIf SelectionForm.rblock.Checked Then
             LockWorkStation()
-        ElseIf Form1.rbrestart.Checked Then
+        ElseIf SelectionForm.rbrestart.Checked Then
             Shell("shutdown -r")
-        ElseIf Form1.rbsleep.Checked Then
+        ElseIf SelectionForm.rbsleep.Checked Then
             'Application.SetSuspendState(PowerState.Suspend, True, True)
             ' BOOLEAN WINAPI SetSuspendState(__in  BOOLEAN Hibernate,_in  BOOLEAN ForceCritical,_in  BOOLEAN DisableWakeEvent);
 
@@ -126,7 +126,7 @@ Public Class Form2
     End Sub
 
     Private Sub Button2_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Button2.Click
-        Form1.Show()
+        SelectionForm.Show()
         Me.Dispose()
     End Sub
 
@@ -150,17 +150,17 @@ Public Class Form2
     End Sub
 
     Private Sub DoItNowToolStripMenuItem_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles DoItNowToolStripMenuItem.Click
-        If Form1.rblogoff.Checked Then
+        If SelectionForm.rblogoff.Checked Then
             Shell("shutdown -l")
-        ElseIf Form1.rbhibernate.Checked Then
+        ElseIf SelectionForm.rbhibernate.Checked Then
             Shell("shutdown -h")
-        ElseIf Form1.rbshutdown.Checked Then
+        ElseIf SelectionForm.rbshutdown.Checked Then
             Shell("shutdown -s")
-        ElseIf Form1.rblock.Checked Then
+        ElseIf SelectionForm.rblock.Checked Then
             LockWorkStation()
-        ElseIf Form1.rbrestart.Checked Then
+        ElseIf SelectionForm.rbrestart.Checked Then
             Shell("shutdown -r")
-        ElseIf Form1.rbsleep.Checked Then
+        ElseIf SelectionForm.rbsleep.Checked Then
             Application.SetSuspendState(PowerState.Suspend, True, True)
         End If
 
@@ -171,5 +171,5 @@ Public Class Form2
         Application.Exit()
     End Sub
 
-  
+
 End Class
