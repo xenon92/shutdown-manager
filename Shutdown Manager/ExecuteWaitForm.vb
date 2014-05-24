@@ -18,21 +18,21 @@ Public Class ExecuteWaitForm
         ToolTip1.SetToolTip(buttonMinimizeToTray, "Minimize to system tray")
 
 
-        If SelectionForm.rbhibernate.Checked Then
+        If SelectionForm.radioButtonHibernate.Checked Then
             Label1.Text = "Hibernating in"
 
-        ElseIf SelectionForm.rbshutdown.Checked Then
+        ElseIf SelectionForm.radioButtonShutdown.Checked Then
             Label1.Text = "Shutting down in"
 
-        ElseIf SelectionForm.rblock.Checked Then
+        ElseIf SelectionForm.radioButtonLock.Checked Then
             Label1.Text = "Locking in"
 
-        ElseIf SelectionForm.rblogoff.Checked Then
+        ElseIf SelectionForm.radioButtonLogoff.Checked Then
             Label1.Text = "Logging off in"
 
-        ElseIf SelectionForm.rbrestart.Checked Then
+        ElseIf SelectionForm.radioButtonRestart.Checked Then
             Label1.Text = "Restarting in"
-        ElseIf SelectionForm.rbsleep.Checked Then
+        ElseIf SelectionForm.radioButtonSleep.Checked Then
             Label1.Text = "Sleeping in"
 
         End If
@@ -64,17 +64,17 @@ Public Class ExecuteWaitForm
         If ProgressBar1.Value = ProgressBar1.Maximum Then
             Timer1.Stop()
 
-            If SelectionForm.rblogoff.Checked Then
+            If SelectionForm.radioButtonLogoff.Checked Then
                 Shell("shutdown -l")
-            ElseIf SelectionForm.rbhibernate.Checked Then
+            ElseIf SelectionForm.radioButtonHibernate.Checked Then
                 Shell("shutdown -h")
-            ElseIf SelectionForm.rbshutdown.Checked Then
+            ElseIf SelectionForm.radioButtonShutdown.Checked Then
                 Shell("shutdown -s")
-            ElseIf SelectionForm.rblock.Checked Then
+            ElseIf SelectionForm.radioButtonLock.Checked Then
                 LockWorkStation()
-            ElseIf SelectionForm.rbrestart.Checked Then
+            ElseIf SelectionForm.radioButtonRestart.Checked Then
                 Shell("shutdown -r")
-            ElseIf SelectionForm.rbsleep.Checked Then
+            ElseIf SelectionForm.radioButtonSleep.Checked Then
                 Application.SetSuspendState(PowerState.Suspend, True, True)
 
             End If
@@ -93,17 +93,17 @@ Public Class ExecuteWaitForm
 
 
     Private Sub buttonDoItNowClick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles buttonDoItNow.Click
-        If SelectionForm.rblogoff.Checked Then
+        If SelectionForm.radioButtonLogoff.Checked Then
             Shell("shutdown -l")
-        ElseIf SelectionForm.rbhibernate.Checked Then
+        ElseIf SelectionForm.radioButtonHibernate.Checked Then
             Shell("shutdown -h")
-        ElseIf SelectionForm.rbshutdown.Checked Then
+        ElseIf SelectionForm.radioButtonShutdown.Checked Then
             Shell("shutdown -s")
-        ElseIf SelectionForm.rblock.Checked Then
+        ElseIf SelectionForm.radioButtonLock.Checked Then
             LockWorkStation()
-        ElseIf SelectionForm.rbrestart.Checked Then
+        ElseIf SelectionForm.radioButtonRestart.Checked Then
             Shell("shutdown -r")
-        ElseIf SelectionForm.rbsleep.Checked Then
+        ElseIf SelectionForm.radioButtonSleep.Checked Then
             'Application.SetSuspendState(PowerState.Suspend, True, True)
             ' BOOLEAN WINAPI SetSuspendState(__in  BOOLEAN Hibernate,_in  BOOLEAN ForceCritical,_in  BOOLEAN DisableWakeEvent);
 
@@ -139,17 +139,17 @@ Public Class ExecuteWaitForm
     End Sub
 
     Private Sub DoItNowToolStripMenuItem_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles DoItNowToolStripMenuItem.Click
-        If SelectionForm.rblogoff.Checked Then
+        If SelectionForm.radioButtonLogoff.Checked Then
             Shell("shutdown -l")
-        ElseIf SelectionForm.rbhibernate.Checked Then
+        ElseIf SelectionForm.radioButtonHibernate.Checked Then
             Shell("shutdown -h")
-        ElseIf SelectionForm.rbshutdown.Checked Then
+        ElseIf SelectionForm.radioButtonShutdown.Checked Then
             Shell("shutdown -s")
-        ElseIf SelectionForm.rblock.Checked Then
+        ElseIf SelectionForm.radioButtonLock.Checked Then
             LockWorkStation()
-        ElseIf SelectionForm.rbrestart.Checked Then
+        ElseIf SelectionForm.radioButtonRestart.Checked Then
             Shell("shutdown -r")
-        ElseIf SelectionForm.rbsleep.Checked Then
+        ElseIf SelectionForm.radioButtonSleep.Checked Then
             Application.SetSuspendState(PowerState.Suspend, True, True)
         End If
 

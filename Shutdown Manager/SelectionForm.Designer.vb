@@ -24,11 +24,11 @@ Partial Class SelectionForm
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(SelectionForm))
-        Me.rbhibernate = New System.Windows.Forms.RadioButton()
-        Me.rbrestart = New System.Windows.Forms.RadioButton()
-        Me.rbshutdown = New System.Windows.Forms.RadioButton()
-        Me.rblock = New System.Windows.Forms.RadioButton()
-        Me.rblogoff = New System.Windows.Forms.RadioButton()
+        Me.radioButtonHibernate = New System.Windows.Forms.RadioButton()
+        Me.radioButtonRestart = New System.Windows.Forms.RadioButton()
+        Me.radioButtonShutdown = New System.Windows.Forms.RadioButton()
+        Me.radioButtonLock = New System.Windows.Forms.RadioButton()
+        Me.radioButtonLogoff = New System.Windows.Forms.RadioButton()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label4 = New System.Windows.Forms.Label()
@@ -39,77 +39,77 @@ Partial Class SelectionForm
         Me.exitPictureBox = New System.Windows.Forms.PictureBox()
         Me.acceptPictureBox = New System.Windows.Forms.PictureBox()
         Me.ToolTip1 = New System.Windows.Forms.ToolTip(Me.components)
-        Me.rbsleep = New System.Windows.Forms.RadioButton()
+        Me.radioButtonSleep = New System.Windows.Forms.RadioButton()
         CType(Me.NumericUpDown1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.NumericUpDown2, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.exitPictureBox, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.acceptPictureBox, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
-        'rbhibernate
+        'radioButtonHibernate
         '
-        Me.rbhibernate.AutoSize = True
-        Me.rbhibernate.BackColor = System.Drawing.Color.Transparent
-        Me.rbhibernate.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.rbhibernate.ForeColor = System.Drawing.Color.White
-        Me.rbhibernate.Location = New System.Drawing.Point(46, 28)
-        Me.rbhibernate.Name = "rbhibernate"
-        Me.rbhibernate.Size = New System.Drawing.Size(153, 38)
-        Me.rbhibernate.TabIndex = 1
-        Me.rbhibernate.Text = "Hibernate"
-        Me.rbhibernate.UseVisualStyleBackColor = False
+        Me.radioButtonHibernate.AutoSize = True
+        Me.radioButtonHibernate.BackColor = System.Drawing.Color.Transparent
+        Me.radioButtonHibernate.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.radioButtonHibernate.ForeColor = System.Drawing.Color.White
+        Me.radioButtonHibernate.Location = New System.Drawing.Point(46, 28)
+        Me.radioButtonHibernate.Name = "radioButtonHibernate"
+        Me.radioButtonHibernate.Size = New System.Drawing.Size(153, 38)
+        Me.radioButtonHibernate.TabIndex = 1
+        Me.radioButtonHibernate.Text = "Hibernate"
+        Me.radioButtonHibernate.UseVisualStyleBackColor = False
         '
-        'rbrestart
+        'radioButtonRestart
         '
-        Me.rbrestart.AutoSize = True
-        Me.rbrestart.BackColor = System.Drawing.Color.Transparent
-        Me.rbrestart.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.rbrestart.ForeColor = System.Drawing.Color.White
-        Me.rbrestart.Location = New System.Drawing.Point(46, 180)
-        Me.rbrestart.Name = "rbrestart"
-        Me.rbrestart.Size = New System.Drawing.Size(120, 38)
-        Me.rbrestart.TabIndex = 3
-        Me.rbrestart.Text = "Restart"
-        Me.rbrestart.UseVisualStyleBackColor = False
+        Me.radioButtonRestart.AutoSize = True
+        Me.radioButtonRestart.BackColor = System.Drawing.Color.Transparent
+        Me.radioButtonRestart.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.radioButtonRestart.ForeColor = System.Drawing.Color.White
+        Me.radioButtonRestart.Location = New System.Drawing.Point(46, 180)
+        Me.radioButtonRestart.Name = "radioButtonRestart"
+        Me.radioButtonRestart.Size = New System.Drawing.Size(120, 38)
+        Me.radioButtonRestart.TabIndex = 3
+        Me.radioButtonRestart.Text = "Restart"
+        Me.radioButtonRestart.UseVisualStyleBackColor = False
         '
-        'rbshutdown
+        'radioButtonShutdown
         '
-        Me.rbshutdown.AutoSize = True
-        Me.rbshutdown.BackColor = System.Drawing.Color.Transparent
-        Me.rbshutdown.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.rbshutdown.ForeColor = System.Drawing.Color.White
-        Me.rbshutdown.Location = New System.Drawing.Point(311, 180)
-        Me.rbshutdown.Name = "rbshutdown"
-        Me.rbshutdown.Size = New System.Drawing.Size(154, 38)
-        Me.rbshutdown.TabIndex = 7
-        Me.rbshutdown.Text = "Shutdown"
-        Me.rbshutdown.UseVisualStyleBackColor = False
+        Me.radioButtonShutdown.AutoSize = True
+        Me.radioButtonShutdown.BackColor = System.Drawing.Color.Transparent
+        Me.radioButtonShutdown.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.radioButtonShutdown.ForeColor = System.Drawing.Color.White
+        Me.radioButtonShutdown.Location = New System.Drawing.Point(311, 180)
+        Me.radioButtonShutdown.Name = "radioButtonShutdown"
+        Me.radioButtonShutdown.Size = New System.Drawing.Size(154, 38)
+        Me.radioButtonShutdown.TabIndex = 7
+        Me.radioButtonShutdown.Text = "Shutdown"
+        Me.radioButtonShutdown.UseVisualStyleBackColor = False
         '
-        'rblock
+        'radioButtonLock
         '
-        Me.rblock.AutoSize = True
-        Me.rblock.BackColor = System.Drawing.Color.Transparent
-        Me.rblock.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.rblock.ForeColor = System.Drawing.Color.White
-        Me.rblock.Location = New System.Drawing.Point(46, 104)
-        Me.rblock.Name = "rblock"
-        Me.rblock.Size = New System.Drawing.Size(89, 38)
-        Me.rblock.TabIndex = 8
-        Me.rblock.Text = "Lock"
-        Me.rblock.UseVisualStyleBackColor = False
+        Me.radioButtonLock.AutoSize = True
+        Me.radioButtonLock.BackColor = System.Drawing.Color.Transparent
+        Me.radioButtonLock.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.radioButtonLock.ForeColor = System.Drawing.Color.White
+        Me.radioButtonLock.Location = New System.Drawing.Point(46, 104)
+        Me.radioButtonLock.Name = "radioButtonLock"
+        Me.radioButtonLock.Size = New System.Drawing.Size(89, 38)
+        Me.radioButtonLock.TabIndex = 8
+        Me.radioButtonLock.Text = "Lock"
+        Me.radioButtonLock.UseVisualStyleBackColor = False
         '
-        'rblogoff
+        'radioButtonLogoff
         '
-        Me.rblogoff.AutoSize = True
-        Me.rblogoff.BackColor = System.Drawing.Color.Transparent
-        Me.rblogoff.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.rblogoff.ForeColor = System.Drawing.Color.White
-        Me.rblogoff.Location = New System.Drawing.Point(311, 104)
-        Me.rblogoff.Name = "rblogoff"
-        Me.rblogoff.Size = New System.Drawing.Size(122, 38)
-        Me.rblogoff.TabIndex = 9
-        Me.rblogoff.Text = "Log Off"
-        Me.rblogoff.UseVisualStyleBackColor = False
+        Me.radioButtonLogoff.AutoSize = True
+        Me.radioButtonLogoff.BackColor = System.Drawing.Color.Transparent
+        Me.radioButtonLogoff.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.radioButtonLogoff.ForeColor = System.Drawing.Color.White
+        Me.radioButtonLogoff.Location = New System.Drawing.Point(311, 104)
+        Me.radioButtonLogoff.Name = "radioButtonLogoff"
+        Me.radioButtonLogoff.Size = New System.Drawing.Size(116, 38)
+        Me.radioButtonLogoff.TabIndex = 9
+        Me.radioButtonLogoff.Text = "Log off"
+        Me.radioButtonLogoff.UseVisualStyleBackColor = False
         '
         'Label1
         '
@@ -218,20 +218,20 @@ Partial Class SelectionForm
         Me.acceptPictureBox.TabIndex = 22
         Me.acceptPictureBox.TabStop = False
         '
-        'rbsleep
+        'radioButtonSleep
         '
-        Me.rbsleep.AutoSize = True
-        Me.rbsleep.BackColor = System.Drawing.Color.Transparent
-        Me.rbsleep.Checked = True
-        Me.rbsleep.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.rbsleep.ForeColor = System.Drawing.Color.White
-        Me.rbsleep.Location = New System.Drawing.Point(311, 28)
-        Me.rbsleep.Name = "rbsleep"
-        Me.rbsleep.Size = New System.Drawing.Size(95, 38)
-        Me.rbsleep.TabIndex = 23
-        Me.rbsleep.TabStop = True
-        Me.rbsleep.Text = "Sleep"
-        Me.rbsleep.UseVisualStyleBackColor = False
+        Me.radioButtonSleep.AutoSize = True
+        Me.radioButtonSleep.BackColor = System.Drawing.Color.Transparent
+        Me.radioButtonSleep.Checked = True
+        Me.radioButtonSleep.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.radioButtonSleep.ForeColor = System.Drawing.Color.White
+        Me.radioButtonSleep.Location = New System.Drawing.Point(311, 28)
+        Me.radioButtonSleep.Name = "radioButtonSleep"
+        Me.radioButtonSleep.Size = New System.Drawing.Size(95, 38)
+        Me.radioButtonSleep.TabIndex = 23
+        Me.radioButtonSleep.TabStop = True
+        Me.radioButtonSleep.Text = "Sleep"
+        Me.radioButtonSleep.UseVisualStyleBackColor = False
         '
         'SelectionForm
         '
@@ -240,7 +240,7 @@ Partial Class SelectionForm
         Me.BackgroundImage = CType(resources.GetObject("$this.BackgroundImage"), System.Drawing.Image)
         Me.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
         Me.ClientSize = New System.Drawing.Size(681, 336)
-        Me.Controls.Add(Me.rbsleep)
+        Me.Controls.Add(Me.radioButtonSleep)
         Me.Controls.Add(Me.acceptPictureBox)
         Me.Controls.Add(Me.NumericUpDown2)
         Me.Controls.Add(Me.NumericUpDown1)
@@ -250,11 +250,11 @@ Partial Class SelectionForm
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
         Me.Controls.Add(Me.exitPictureBox)
-        Me.Controls.Add(Me.rblogoff)
-        Me.Controls.Add(Me.rblock)
-        Me.Controls.Add(Me.rbshutdown)
-        Me.Controls.Add(Me.rbrestart)
-        Me.Controls.Add(Me.rbhibernate)
+        Me.Controls.Add(Me.radioButtonLogoff)
+        Me.Controls.Add(Me.radioButtonLock)
+        Me.Controls.Add(Me.radioButtonShutdown)
+        Me.Controls.Add(Me.radioButtonRestart)
+        Me.Controls.Add(Me.radioButtonHibernate)
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.MaximizeBox = False
@@ -269,11 +269,11 @@ Partial Class SelectionForm
         Me.PerformLayout()
 
     End Sub
-    Friend WithEvents rbhibernate As System.Windows.Forms.RadioButton
-    Friend WithEvents rbrestart As System.Windows.Forms.RadioButton
-    Friend WithEvents rbshutdown As System.Windows.Forms.RadioButton
-    Friend WithEvents rblock As System.Windows.Forms.RadioButton
-    Friend WithEvents rblogoff As System.Windows.Forms.RadioButton
+    Friend WithEvents radioButtonHibernate As System.Windows.Forms.RadioButton
+    Friend WithEvents radioButtonRestart As System.Windows.Forms.RadioButton
+    Friend WithEvents radioButtonShutdown As System.Windows.Forms.RadioButton
+    Friend WithEvents radioButtonLock As System.Windows.Forms.RadioButton
+    Friend WithEvents radioButtonLogoff As System.Windows.Forms.RadioButton
     Friend WithEvents Label1 As System.Windows.Forms.Label
     Friend WithEvents Label2 As System.Windows.Forms.Label
     Friend WithEvents Label4 As System.Windows.Forms.Label
@@ -284,6 +284,6 @@ Partial Class SelectionForm
     Friend WithEvents exitPictureBox As System.Windows.Forms.PictureBox
     Friend WithEvents acceptPictureBox As System.Windows.Forms.PictureBox
     Friend WithEvents ToolTip1 As System.Windows.Forms.ToolTip
-    Friend WithEvents rbsleep As System.Windows.Forms.RadioButton
+    Friend WithEvents radioButtonSleep As System.Windows.Forms.RadioButton
 
 End Class

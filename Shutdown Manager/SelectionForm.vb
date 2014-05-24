@@ -19,11 +19,11 @@
 
 
     Private Sub selectionFormLoad(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
-        ToolTip1.SetToolTip(rbhibernate, "Hibernate system")
-        ToolTip1.SetToolTip(rbrestart, "Restart system")
-        ToolTip1.SetToolTip(rblock, "Switch user\Lock system")
-        ToolTip1.SetToolTip(rblogoff, "Log off")
-        ToolTip1.SetToolTip(rbshutdown, "Shutdown system")
+        ToolTip1.SetToolTip(radioButtonHibernate, "Hibernate system")
+        ToolTip1.SetToolTip(radioButtonRestart, "Restart system")
+        ToolTip1.SetToolTip(radioButtonLock, "Switch user\Lock system")
+        ToolTip1.SetToolTip(radioButtonLogoff, "Log off")
+        ToolTip1.SetToolTip(radioButtonShutdown, "Shutdown system")
         ToolTip1.SetToolTip(acceptPictureBox, "Accept")
         ToolTip1.SetToolTip(exitPictureBox, "Exit")
     End Sub
