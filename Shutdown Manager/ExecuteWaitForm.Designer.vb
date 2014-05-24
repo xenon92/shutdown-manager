@@ -32,9 +32,9 @@ Partial Class ExecuteWaitForm
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label4 = New System.Windows.Forms.Label()
         Me.Label5 = New System.Windows.Forms.Label()
-        Me.Button1 = New System.Windows.Forms.Button()
-        Me.Button2 = New System.Windows.Forms.Button()
-        Me.Button3 = New System.Windows.Forms.Button()
+        Me.buttonDoItNow = New System.Windows.Forms.Button()
+        Me.buttonBack = New System.Windows.Forms.Button()
+        Me.buttonMinimizeToTray = New System.Windows.Forms.Button()
         Me.NotifyIcon1 = New System.Windows.Forms.NotifyIcon(Me.components)
         Me.ContextMenuStrip1 = New System.Windows.Forms.ContextMenuStrip(Me.components)
         Me.RestoreToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
@@ -133,38 +133,38 @@ Partial Class ExecuteWaitForm
         Me.Label5.TabIndex = 17
         Me.Label5.Text = "v2.2"
         '
-        'Button1
+        'buttonDoItNow
         '
-        Me.Button1.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.Button1.Font = New System.Drawing.Font("Century Gothic", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button1.Location = New System.Drawing.Point(536, 77)
-        Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(89, 46)
-        Me.Button1.TabIndex = 18
-        Me.Button1.Text = "Do it Now!"
-        Me.Button1.UseVisualStyleBackColor = True
+        Me.buttonDoItNow.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.buttonDoItNow.Font = New System.Drawing.Font("Century Gothic", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.buttonDoItNow.Location = New System.Drawing.Point(536, 77)
+        Me.buttonDoItNow.Name = "buttonDoItNow"
+        Me.buttonDoItNow.Size = New System.Drawing.Size(89, 46)
+        Me.buttonDoItNow.TabIndex = 18
+        Me.buttonDoItNow.Text = "Do it Now!"
+        Me.buttonDoItNow.UseVisualStyleBackColor = True
         '
-        'Button2
+        'buttonBack
         '
-        Me.Button2.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.Button2.Font = New System.Drawing.Font("Century Gothic", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button2.Location = New System.Drawing.Point(536, 129)
-        Me.Button2.Name = "Button2"
-        Me.Button2.Size = New System.Drawing.Size(89, 46)
-        Me.Button2.TabIndex = 19
-        Me.Button2.Text = "Back"
-        Me.Button2.UseVisualStyleBackColor = True
+        Me.buttonBack.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.buttonBack.Font = New System.Drawing.Font("Century Gothic", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.buttonBack.Location = New System.Drawing.Point(536, 129)
+        Me.buttonBack.Name = "buttonBack"
+        Me.buttonBack.Size = New System.Drawing.Size(89, 46)
+        Me.buttonBack.TabIndex = 19
+        Me.buttonBack.Text = "Back"
+        Me.buttonBack.UseVisualStyleBackColor = True
         '
-        'Button3
+        'buttonMinimizeToTray
         '
-        Me.Button3.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.Button3.Font = New System.Drawing.Font("Century Gothic", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button3.Location = New System.Drawing.Point(536, 25)
-        Me.Button3.Name = "Button3"
-        Me.Button3.Size = New System.Drawing.Size(89, 46)
-        Me.Button3.TabIndex = 20
-        Me.Button3.Text = "Minimize To Tray"
-        Me.Button3.UseVisualStyleBackColor = True
+        Me.buttonMinimizeToTray.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.buttonMinimizeToTray.Font = New System.Drawing.Font("Century Gothic", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.buttonMinimizeToTray.Location = New System.Drawing.Point(536, 25)
+        Me.buttonMinimizeToTray.Name = "buttonMinimizeToTray"
+        Me.buttonMinimizeToTray.Size = New System.Drawing.Size(89, 46)
+        Me.buttonMinimizeToTray.TabIndex = 20
+        Me.buttonMinimizeToTray.Text = "Minimize To Tray"
+        Me.buttonMinimizeToTray.UseVisualStyleBackColor = True
         '
         'NotifyIcon1
         '
@@ -214,10 +214,10 @@ Partial Class ExecuteWaitForm
         Me.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
         Me.ClientSize = New System.Drawing.Size(637, 218)
         Me.Controls.Add(Me.Label5)
-        Me.Controls.Add(Me.Button3)
+        Me.Controls.Add(Me.buttonMinimizeToTray)
         Me.Controls.Add(Me.Label4)
-        Me.Controls.Add(Me.Button2)
-        Me.Controls.Add(Me.Button1)
+        Me.Controls.Add(Me.buttonBack)
+        Me.Controls.Add(Me.buttonDoItNow)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.exitPictureBox)
         Me.Controls.Add(Me.Label3)
@@ -243,9 +243,9 @@ Partial Class ExecuteWaitForm
     Friend WithEvents Label2 As System.Windows.Forms.Label
     Friend WithEvents Label4 As System.Windows.Forms.Label
     Friend WithEvents Label5 As System.Windows.Forms.Label
-    Friend WithEvents Button1 As System.Windows.Forms.Button
-    Friend WithEvents Button2 As System.Windows.Forms.Button
-    Friend WithEvents Button3 As System.Windows.Forms.Button
+    Friend WithEvents buttonDoItNow As System.Windows.Forms.Button
+    Friend WithEvents buttonBack As System.Windows.Forms.Button
+    Friend WithEvents buttonMinimizeToTray As System.Windows.Forms.Button
     Friend WithEvents NotifyIcon1 As System.Windows.Forms.NotifyIcon
     Friend WithEvents ContextMenuStrip1 As System.Windows.Forms.ContextMenuStrip
     Friend WithEvents RestoreToolStripMenuItem As System.Windows.Forms.ToolStripMenuItem

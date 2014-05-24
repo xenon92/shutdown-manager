@@ -11,11 +11,11 @@ Public Class ExecuteWaitForm
 
     Private Sub Form2_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
         NotifyIcon1.Visible = False
-        ToolTip1.SetToolTip(Button1, "Perform the operation now!")
+        ToolTip1.SetToolTip(buttonDoItNow, "Perform the operation now!")
         ToolTip1.SetToolTip(exitPictureBox, "Cancel timer and Exit")
-        ToolTip1.SetToolTip(Button2, "Go to main window")
+        ToolTip1.SetToolTip(buttonBack, "Go to main window")
         ToolTip1.SetToolTip(ProgressBar1, "Progress")
-        ToolTip1.SetToolTip(Button3, "Minimize to system tray")
+        ToolTip1.SetToolTip(buttonMinimizeToTray, "Minimize to system tray")
 
 
         If SelectionForm.rbhibernate.Checked Then
@@ -52,8 +52,6 @@ Public Class ExecuteWaitForm
 
 
     Private Sub Timer1_Tick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Timer1.Tick
-
-
 
         If ProgressBar1.Value Mod 60 = 0 Then
             Label2.Text = Val(Label2.Text) - 1
@@ -94,7 +92,7 @@ Public Class ExecuteWaitForm
     End Sub
 
 
-    Private Sub Button1_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Button1.Click
+    Private Sub buttonDoItNowClick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles buttonDoItNow.Click
         If SelectionForm.rblogoff.Checked Then
             Shell("shutdown -l")
         ElseIf SelectionForm.rbhibernate.Checked Then
@@ -116,12 +114,12 @@ Public Class ExecuteWaitForm
 
     End Sub
 
-    Private Sub Button2_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Button2.Click
+    Private Sub buttonBackClick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles buttonBack.Click
         SelectionForm.Show()
         Me.Dispose()
     End Sub
 
-    Private Sub Button3_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles Button3.Click
+    Private Sub buttonMinimizeToTrayClick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles buttonMinimizeToTray.Click
         Me.Hide()
         NotifyIcon1.Visible = True
 
