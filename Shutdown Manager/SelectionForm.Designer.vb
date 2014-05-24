@@ -50,11 +50,11 @@ Partial Class SelectionForm
         '
         Me.rbhibernate.AutoSize = True
         Me.rbhibernate.BackColor = System.Drawing.Color.Transparent
-        Me.rbhibernate.Font = New System.Drawing.Font("Showcard Gothic", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.rbhibernate.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.rbhibernate.ForeColor = System.Drawing.Color.White
         Me.rbhibernate.Location = New System.Drawing.Point(46, 28)
         Me.rbhibernate.Name = "rbhibernate"
-        Me.rbhibernate.Size = New System.Drawing.Size(195, 40)
+        Me.rbhibernate.Size = New System.Drawing.Size(153, 38)
         Me.rbhibernate.TabIndex = 1
         Me.rbhibernate.Text = "Hibernate"
         Me.rbhibernate.UseVisualStyleBackColor = False
@@ -63,11 +63,11 @@ Partial Class SelectionForm
         '
         Me.rbrestart.AutoSize = True
         Me.rbrestart.BackColor = System.Drawing.Color.Transparent
-        Me.rbrestart.Font = New System.Drawing.Font("Showcard Gothic", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.rbrestart.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.rbrestart.ForeColor = System.Drawing.Color.White
         Me.rbrestart.Location = New System.Drawing.Point(46, 180)
         Me.rbrestart.Name = "rbrestart"
-        Me.rbrestart.Size = New System.Drawing.Size(161, 40)
+        Me.rbrestart.Size = New System.Drawing.Size(120, 38)
         Me.rbrestart.TabIndex = 3
         Me.rbrestart.Text = "Restart"
         Me.rbrestart.UseVisualStyleBackColor = False
@@ -76,11 +76,11 @@ Partial Class SelectionForm
         '
         Me.rbshutdown.AutoSize = True
         Me.rbshutdown.BackColor = System.Drawing.Color.Transparent
-        Me.rbshutdown.Font = New System.Drawing.Font("Showcard Gothic", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.rbshutdown.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.rbshutdown.ForeColor = System.Drawing.Color.White
         Me.rbshutdown.Location = New System.Drawing.Point(311, 180)
         Me.rbshutdown.Name = "rbshutdown"
-        Me.rbshutdown.Size = New System.Drawing.Size(202, 40)
+        Me.rbshutdown.Size = New System.Drawing.Size(154, 38)
         Me.rbshutdown.TabIndex = 7
         Me.rbshutdown.Text = "Shutdown"
         Me.rbshutdown.UseVisualStyleBackColor = False
@@ -89,11 +89,11 @@ Partial Class SelectionForm
         '
         Me.rblock.AutoSize = True
         Me.rblock.BackColor = System.Drawing.Color.Transparent
-        Me.rblock.Font = New System.Drawing.Font("Showcard Gothic", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.rblock.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.rblock.ForeColor = System.Drawing.Color.White
         Me.rblock.Location = New System.Drawing.Point(46, 104)
         Me.rblock.Name = "rblock"
-        Me.rblock.Size = New System.Drawing.Size(107, 40)
+        Me.rblock.Size = New System.Drawing.Size(89, 38)
         Me.rblock.TabIndex = 8
         Me.rblock.Text = "Lock"
         Me.rblock.UseVisualStyleBackColor = False
@@ -102,11 +102,11 @@ Partial Class SelectionForm
         '
         Me.rblogoff.AutoSize = True
         Me.rblogoff.BackColor = System.Drawing.Color.Transparent
-        Me.rblogoff.Font = New System.Drawing.Font("Showcard Gothic", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.rblogoff.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.rblogoff.ForeColor = System.Drawing.Color.White
         Me.rblogoff.Location = New System.Drawing.Point(311, 104)
         Me.rblogoff.Name = "rblogoff"
-        Me.rblogoff.Size = New System.Drawing.Size(148, 40)
+        Me.rblogoff.Size = New System.Drawing.Size(122, 38)
         Me.rblogoff.TabIndex = 9
         Me.rblogoff.Text = "Log Off"
         Me.rblogoff.UseVisualStyleBackColor = False
@@ -115,11 +115,11 @@ Partial Class SelectionForm
         '
         Me.Label1.AutoSize = True
         Me.Label1.BackColor = System.Drawing.Color.Transparent
-        Me.Label1.Font = New System.Drawing.Font("Showcard Gothic", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.Font = New System.Drawing.Font("Chaparral Pro", 18.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.ForeColor = System.Drawing.Color.White
         Me.Label1.Location = New System.Drawing.Point(115, 266)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(100, 30)
+        Me.Label1.Size = New System.Drawing.Size(82, 28)
         Me.Label1.TabIndex = 12
         Me.Label1.Text = "Timer :"
         '
@@ -127,11 +127,11 @@ Partial Class SelectionForm
         '
         Me.Label2.AutoSize = True
         Me.Label2.BackColor = System.Drawing.Color.Transparent
-        Me.Label2.Font = New System.Drawing.Font("Century Gothic", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label2.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label2.ForeColor = System.Drawing.Color.White
         Me.Label2.Location = New System.Drawing.Point(502, 311)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(167, 16)
+        Me.Label2.Size = New System.Drawing.Size(155, 13)
         Me.Label2.TabIndex = 14
         Me.Label2.Text = "By Shubhang Rathore ©  2011"
         '
@@ -139,11 +139,11 @@ Partial Class SelectionForm
         '
         Me.Label4.AutoSize = True
         Me.Label4.BackColor = System.Drawing.Color.Transparent
-        Me.Label4.Font = New System.Drawing.Font("Century Gothic", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label4.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label4.ForeColor = System.Drawing.Color.White
         Me.Label4.Location = New System.Drawing.Point(12, 311)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(31, 16)
+        Me.Label4.Size = New System.Drawing.Size(29, 13)
         Me.Label4.TabIndex = 16
         Me.Label4.Text = "v2.2"
         '
@@ -151,11 +151,11 @@ Partial Class SelectionForm
         '
         Me.Label3.AutoSize = True
         Me.Label3.BackColor = System.Drawing.Color.Transparent
-        Me.Label3.Font = New System.Drawing.Font("Century Gothic", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label3.Font = New System.Drawing.Font("Tahoma", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label3.ForeColor = System.Drawing.Color.White
         Me.Label3.Location = New System.Drawing.Point(247, 246)
         Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(40, 17)
+        Me.Label3.Size = New System.Drawing.Size(38, 14)
         Me.Label3.TabIndex = 17
         Me.Label3.Text = "Hours"
         '
@@ -163,11 +163,11 @@ Partial Class SelectionForm
         '
         Me.Label5.AutoSize = True
         Me.Label5.BackColor = System.Drawing.Color.Transparent
-        Me.Label5.Font = New System.Drawing.Font("Century Gothic", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label5.Font = New System.Drawing.Font("Tahoma", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label5.ForeColor = System.Drawing.Color.White
         Me.Label5.Location = New System.Drawing.Point(322, 246)
         Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(54, 17)
+        Me.Label5.Size = New System.Drawing.Size(49, 14)
         Me.Label5.TabIndex = 18
         Me.Label5.Text = "Minutes"
         '
@@ -223,11 +223,11 @@ Partial Class SelectionForm
         Me.rbsleep.AutoSize = True
         Me.rbsleep.BackColor = System.Drawing.Color.Transparent
         Me.rbsleep.Checked = True
-        Me.rbsleep.Font = New System.Drawing.Font("Showcard Gothic", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.rbsleep.Font = New System.Drawing.Font("Chaparral Pro", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.rbsleep.ForeColor = System.Drawing.Color.White
         Me.rbsleep.Location = New System.Drawing.Point(311, 28)
         Me.rbsleep.Name = "rbsleep"
-        Me.rbsleep.Size = New System.Drawing.Size(115, 40)
+        Me.rbsleep.Size = New System.Drawing.Size(95, 38)
         Me.rbsleep.TabIndex = 23
         Me.rbsleep.TabStop = True
         Me.rbsleep.Text = "Sleep"
