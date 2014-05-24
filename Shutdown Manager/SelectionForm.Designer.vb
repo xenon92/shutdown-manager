@@ -131,9 +131,9 @@ Partial Class SelectionForm
         Me.Label2.ForeColor = System.Drawing.Color.White
         Me.Label2.Location = New System.Drawing.Point(502, 311)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(155, 13)
+        Me.Label2.Size = New System.Drawing.Size(171, 13)
         Me.Label2.TabIndex = 14
-        Me.Label2.Text = "By Shubhang Rathore ©  2011"
+        Me.Label2.Text = "© 2011, 2014  Shubhang Rathore"
         '
         'Label4
         '

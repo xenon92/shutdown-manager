@@ -115,11 +115,11 @@ Partial Class ExecuteWaitForm
         Me.Label4.BackColor = System.Drawing.Color.Transparent
         Me.Label4.Font = New System.Drawing.Font("Tahoma", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label4.ForeColor = System.Drawing.Color.White
-        Me.Label4.Location = New System.Drawing.Point(458, 193)
+        Me.Label4.Location = New System.Drawing.Point(448, 193)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(155, 13)
+        Me.Label4.Size = New System.Drawing.Size(171, 13)
         Me.Label4.TabIndex = 15
-        Me.Label4.Text = "By Shubhang Rathore ©  2011"
+        Me.Label4.Text = "© 2011, 2014  Shubhang Rathore"
         '
         'Label5
         '
