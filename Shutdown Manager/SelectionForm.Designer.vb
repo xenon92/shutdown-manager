@@ -145,7 +145,7 @@ Partial Class SelectionForm
         Me.Label4.Name = "Label4"
         Me.Label4.Size = New System.Drawing.Size(29, 13)
         Me.Label4.TabIndex = 16
-        Me.Label4.Text = "v2.2"
+        Me.Label4.Text = "v2.3"
         '
         'Label3
         '

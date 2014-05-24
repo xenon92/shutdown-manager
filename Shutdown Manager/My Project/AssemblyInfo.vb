@@ -12,7 +12,7 @@ Imports System.Runtime.InteropServices
 <Assembly: AssemblyDescription("PC Power Management Software")> 
 <Assembly: AssemblyCompany("")> 
 <Assembly: AssemblyProduct("")> 
-<Assembly: AssemblyCopyright("By Shubhang Rathore ©  2011")> 
+<Assembly: AssemblyCopyright("© 2011, 2014  Shubhang Rathore")> 
 <Assembly: AssemblyTrademark("")> 
 
 <Assembly: ComVisible(False)>
@@ -31,5 +31,5 @@ Imports System.Runtime.InteropServices
 ' by using the '*' as shown below:
 ' <Assembly: AssemblyVersion("1.0.*")> 
 
-<Assembly: AssemblyVersion("2.2.0.0")> 
-<Assembly: AssemblyFileVersion("2.2.0.0")> 
+<Assembly: AssemblyVersion("2.3.0.0")> 
+<Assembly: AssemblyFileVersion("2.3.0.0")> 

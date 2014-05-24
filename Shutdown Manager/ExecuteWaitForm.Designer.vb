@@ -131,7 +131,7 @@ Partial Class ExecuteWaitForm
         Me.Label5.Name = "Label5"
         Me.Label5.Size = New System.Drawing.Size(29, 13)
         Me.Label5.TabIndex = 17
-        Me.Label5.Text = "v2.2"
+        Me.Label5.Text = "v2.3"
         '
         'buttonDoItNow
         '
