@@ -7,7 +7,7 @@
 
     Private Sub acceptPictureBoxClick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles acceptPictureBox.Click
         If NumericUpDown1.Value = 0 And NumericUpDown2.Value = 0 Then
-            MsgBox("Choose Minimum time as 1 Minute")
+            MsgBox("Choose minimum time as 1 minute")
 
         Else
 
