@@ -18,7 +18,7 @@
     End Sub
 
 
-    Private Sub Form1_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
+    Private Sub selectionFormLoad(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
         ToolTip1.SetToolTip(rbhibernate, "Hibernate system")
         ToolTip1.SetToolTip(rbrestart, "Restart system")
         ToolTip1.SetToolTip(rblock, "Switch user\Lock system")

@@ -9,7 +9,7 @@ Public Class ExecuteWaitForm
         Application.Exit()
     End Sub
 
-    Private Sub Form2_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
+    Private Sub executeWaitFormLoad(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
         NotifyIcon1.Visible = False
         ToolTip1.SetToolTip(buttonDoItNow, "Perform the operation now!")
         ToolTip1.SetToolTip(exitPictureBox, "Cancel timer and Exit")
@@ -87,7 +87,7 @@ Public Class ExecuteWaitForm
     End Sub
 
 
-    Private Sub Form_FormClosing(ByVal sender As Object, ByVal e As System.Windows.Forms.FormClosingEventArgs) Handles Me.FormClosing
+    Private Sub executeWaitFormClosing(ByVal sender As Object, ByVal e As System.Windows.Forms.FormClosingEventArgs) Handles Me.FormClosing
         Application.Exit()
     End Sub
 
