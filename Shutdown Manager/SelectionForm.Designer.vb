@@ -36,14 +36,14 @@ Partial Class SelectionForm
         Me.Label5 = New System.Windows.Forms.Label()
         Me.NumericUpDown1 = New System.Windows.Forms.NumericUpDown()
         Me.NumericUpDown2 = New System.Windows.Forms.NumericUpDown()
-        Me.PictureBox2 = New System.Windows.Forms.PictureBox()
-        Me.PictureBox1 = New System.Windows.Forms.PictureBox()
+        Me.exitPictureBox = New System.Windows.Forms.PictureBox()
+        Me.acceptPictureBox = New System.Windows.Forms.PictureBox()
         Me.ToolTip1 = New System.Windows.Forms.ToolTip(Me.components)
         Me.rbsleep = New System.Windows.Forms.RadioButton()
         CType(Me.NumericUpDown1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.NumericUpDown2, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.PictureBox2, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.exitPictureBox, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.acceptPictureBox, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'rbhibernate
@@ -192,31 +192,31 @@ Partial Class SelectionForm
         Me.NumericUpDown2.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         Me.NumericUpDown2.Value = New Decimal(New Integer() {1, 0, 0, 0})
         '
-        'PictureBox2
+        'exitPictureBox
         '
-        Me.PictureBox2.BackColor = System.Drawing.Color.Transparent
-        Me.PictureBox2.BackgroundImage = CType(resources.GetObject("PictureBox2.BackgroundImage"), System.Drawing.Image)
-        Me.PictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom
-        Me.PictureBox2.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.PictureBox2.Location = New System.Drawing.Point(536, 186)
-        Me.PictureBox2.Name = "PictureBox2"
-        Me.PictureBox2.Size = New System.Drawing.Size(117, 71)
-        Me.PictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom
-        Me.PictureBox2.TabIndex = 11
-        Me.PictureBox2.TabStop = False
+        Me.exitPictureBox.BackColor = System.Drawing.Color.Transparent
+        Me.exitPictureBox.BackgroundImage = CType(resources.GetObject("exitPictureBox.BackgroundImage"), System.Drawing.Image)
+        Me.exitPictureBox.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom
+        Me.exitPictureBox.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.exitPictureBox.Location = New System.Drawing.Point(536, 186)
+        Me.exitPictureBox.Name = "exitPictureBox"
+        Me.exitPictureBox.Size = New System.Drawing.Size(117, 71)
+        Me.exitPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom
+        Me.exitPictureBox.TabIndex = 11
+        Me.exitPictureBox.TabStop = False
         '
-        'PictureBox1
+        'acceptPictureBox
         '
-        Me.PictureBox1.BackColor = System.Drawing.Color.Transparent
-        Me.PictureBox1.BackgroundImage = CType(resources.GetObject("PictureBox1.BackgroundImage"), System.Drawing.Image)
-        Me.PictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom
-        Me.PictureBox1.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.PictureBox1.Location = New System.Drawing.Point(536, 79)
-        Me.PictureBox1.Name = "PictureBox1"
-        Me.PictureBox1.Size = New System.Drawing.Size(117, 71)
-        Me.PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom
-        Me.PictureBox1.TabIndex = 22
-        Me.PictureBox1.TabStop = False
+        Me.acceptPictureBox.BackColor = System.Drawing.Color.Transparent
+        Me.acceptPictureBox.BackgroundImage = CType(resources.GetObject("acceptPictureBox.BackgroundImage"), System.Drawing.Image)
+        Me.acceptPictureBox.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom
+        Me.acceptPictureBox.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.acceptPictureBox.Location = New System.Drawing.Point(536, 79)
+        Me.acceptPictureBox.Name = "acceptPictureBox"
+        Me.acceptPictureBox.Size = New System.Drawing.Size(117, 71)
+        Me.acceptPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom
+        Me.acceptPictureBox.TabIndex = 22
+        Me.acceptPictureBox.TabStop = False
         '
         'rbsleep
         '
@@ -233,7 +233,7 @@ Partial Class SelectionForm
         Me.rbsleep.Text = "Sleep"
         Me.rbsleep.UseVisualStyleBackColor = False
         '
-        'Form1
+        'SelectionForm
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
@@ -241,7 +241,7 @@ Partial Class SelectionForm
         Me.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
         Me.ClientSize = New System.Drawing.Size(681, 336)
         Me.Controls.Add(Me.rbsleep)
-        Me.Controls.Add(Me.PictureBox1)
+        Me.Controls.Add(Me.acceptPictureBox)
         Me.Controls.Add(Me.NumericUpDown2)
         Me.Controls.Add(Me.NumericUpDown1)
         Me.Controls.Add(Me.Label5)
@@ -249,7 +249,7 @@ Partial Class SelectionForm
         Me.Controls.Add(Me.Label4)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
-        Me.Controls.Add(Me.PictureBox2)
+        Me.Controls.Add(Me.exitPictureBox)
         Me.Controls.Add(Me.rblogoff)
         Me.Controls.Add(Me.rblock)
         Me.Controls.Add(Me.rbshutdown)
@@ -258,13 +258,13 @@ Partial Class SelectionForm
         Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle
         Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
         Me.MaximizeBox = False
-        Me.Name = "Form1"
+        Me.Name = "SelectionForm"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "Shutdown Manager"
         CType(Me.NumericUpDown1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.NumericUpDown2, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.PictureBox2, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.exitPictureBox, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.acceptPictureBox, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
@@ -281,8 +281,8 @@ Partial Class SelectionForm
     Friend WithEvents Label5 As System.Windows.Forms.Label
     Friend WithEvents NumericUpDown1 As System.Windows.Forms.NumericUpDown
     Friend WithEvents NumericUpDown2 As System.Windows.Forms.NumericUpDown
-    Friend WithEvents PictureBox2 As System.Windows.Forms.PictureBox
-    Friend WithEvents PictureBox1 As System.Windows.Forms.PictureBox
+    Friend WithEvents exitPictureBox As System.Windows.Forms.PictureBox
+    Friend WithEvents acceptPictureBox As System.Windows.Forms.PictureBox
     Friend WithEvents ToolTip1 As System.Windows.Forms.ToolTip
     Friend WithEvents rbsleep As System.Windows.Forms.RadioButton
 

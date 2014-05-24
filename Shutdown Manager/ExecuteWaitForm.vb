@@ -5,14 +5,14 @@ Public Class ExecuteWaitForm
     Declare Function LockWorkStation Lib "user32.dll" () As Long
 
 
-    Private Sub PictureBox1_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles PictureBox1.Click
+    Private Sub exitPictureBoxClick(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles exitPictureBox.Click
         Application.Exit()
     End Sub
 
     Private Sub Form2_Load(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles MyBase.Load
         NotifyIcon1.Visible = False
         ToolTip1.SetToolTip(Button1, "Perform The Operation Now!")
-        ToolTip1.SetToolTip(PictureBox1, "Cancel the Countdown")
+        ToolTip1.SetToolTip(exitPictureBox, "Cancel the Countdown")
         ToolTip1.SetToolTip(Button2, "Go to the Main window")
         ToolTip1.SetToolTip(ProgressBar1, "Progress")
         ToolTip1.SetToolTip(Button3, "Minimize to System Tray")
