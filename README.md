@@ -37,6 +37,13 @@ How to Use?
 System will automatically perform the job after the set time interval.
 
 
+Changelog
+----
+
+Changelog can be found [HERE](https://bitbucket.org/xenon92/shutdown-manager/src/ffcb5eca4882/CHANGELOG.md?at=master)
+
+
+
 System Requirements
 ----
 
