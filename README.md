@@ -1,7 +1,7 @@
 Shutdown-Manager
 ================
 
-- .NET software with a Timer to Shutdown/Hibernate/Sleep/Restart/Log off/Lock your Windows PC
+- .NET software with a Timer to Shutdown, Hibernate, Sleep, Restart, Log off or Lock your Windows system
 - Latest version: v2.3
 
 
