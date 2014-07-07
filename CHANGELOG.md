@@ -4,10 +4,6 @@ Shutdown-Manager
 Changelog
 ----
 
-####v2.2
-
-- Initial release on subversion system
-
 
 ####v2.3
 
@@ -16,6 +12,11 @@ Changelog
 - Updated ToolTipTexts
 - Updated Font style
 - Other minor updates
+
+
+####v2.2
+
+- Initial release on subversion system
 
 
 Copyright
